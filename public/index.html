@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ripe Bot - Tweet Preview</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Ripe Bot</h1>
+      <p class="subtitle">Multi-Project Twitter Bot Preview</p>
+    </header>
+
+    <main>
+      <!-- Tab Navigation -->
+      <div class="tabs">
+        <button class="tab active" data-tab="single">Single Preview</button>
+        <button class="tab" data-tab="all">All Events</button>
+      </div>
+
+      <!-- Single Preview Tab -->
+      <div id="tab-single" class="tab-content active">
+        <section class="controls">
+          <div class="form-group">
+            <label for="project">Project</label>
+            <select id="project">
+              <option value="">Loading...</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="eventType">Event Type</label>
+            <select id="eventType">
+              <option value="mint">Mint</option>
+              <option value="batch_mint">Batch Mint</option>
+              <option value="auction_created">Auction Created</option>
+              <option value="auction_bid">Auction Bid</option>
+              <option value="sale">Sale</option>
+              <option value="batch_sale">Batch Sale</option>
+              <option value="edition_created">Edition Created</option>
+              <option value="edition_mint">Edition Mint</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="tokenId">Token ID</label>
+            <input type="number" id="tokenId" value="1" min="1">
+          </div>
+
+          <button id="preview-btn" class="btn-primary">Generate Preview</button>
+        </section>
+
+        <section class="preview-container">
+          <div class="tweet-preview" id="tweet-preview">
+            <div class="tweet-header">
+              <div class="avatar"></div>
+              <div class="account-info">
+                <span class="name">Bot Preview</span>
+                <span class="handle">@your_bot</span>
+              </div>
+            </div>
+            <div class="tweet-content" id="tweet-content">
+              <p>Select options above and click "Generate Preview" to see a tweet preview.</p>
+            </div>
+            <div class="tweet-images" id="tweet-images" style="display: none;">
+              <!-- Single or multiple images rendered here -->
+            </div>
+            <div class="tweet-meta" id="tweet-meta">
+              <span class="char-count">0/280</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- All Events Tab -->
+      <div id="tab-all" class="tab-content">
+        <section class="controls controls-compact">
+          <div class="form-group">
+            <label for="project-all">Project</label>
+            <select id="project-all">
+              <option value="">Loading...</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="tokenId-all">Token ID</label>
+            <input type="number" id="tokenId-all" value="1" min="1">
+          </div>
+
+          <button id="load-all-btn" class="btn-primary">Load All Events</button>
+        </section>
+
+        <section class="events-list" id="events-list">
+          <p class="events-placeholder">Select a project and token ID, then click "Load All Events"</p>
+        </section>
+      </div>
+
+      <section class="projects-list" id="projects-list">
+        <h2>Registered Projects</h2>
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated by JavaScript -->
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Ripe Bot v1.0.0</p>
+    </footer>
+  </div>
+
+  <script src="preview.js"></script>
+</body>
+</html>

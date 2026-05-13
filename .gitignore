@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Data/state files
+data/
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local scratch / one-off scripts kept out of the repo
+scratch/
+
+# Claude session metadata
+.claude/
+
+# Generated sample renders (regenerate with scripts/generate-grid-samples.ts)
+grid-samples/
+
+# Sample media that the preview dashboard serves locally
+public/vd-gifs/
+public/vd-videos/
+
+# Operational logs
+daily-recaps.txt

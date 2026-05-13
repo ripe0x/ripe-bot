@@ -1,0 +1,46 @@
+{
+  "name": "ripe-bot",
+  "version": "1.0.0",
+  "description": "Multi-project onchain Twitter bot for auction bids, mints, and secondary sales",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "dry-run": "node dist/index.js --dry-run",
+    "verify": "node dist/index.js --verify",
+    "typecheck": "tsc --noEmit",
+    "gif-server": "tsx src/services/gifServer.ts",
+    "gif-server:dev": "tsx watch src/services/gifServer.ts"
+  },
+  "keywords": [
+    "twitter",
+    "bot",
+    "ethereum",
+    "nft",
+    "onchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "canvas": "^2.11.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "gifencoder": "^2.0.1",
+    "puppeteer": "^22.0.0",
+    "sharp": "^0.33.5",
+    "twitter-api-v2": "^1.17.2",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/gifencoder": "^2.0.3",
+    "@types/node": "^22.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
